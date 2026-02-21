@@ -1,0 +1,1017 @@
+/* General Body */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+}
+
+/* Container with Sidebar + Main Content */
+.container {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #ffffff;   /* White background */
+    color: #333;
+    padding: 25px 20px;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #eee;
+    box-shadow: 4px 0 20px rgba(0,0,0,0.05);
+}
+
+/* Logo */
+.sidebar h2 {
+    color: #ff7a00;;
+    margin-bottom: 40px;
+    font-weight: 600;
+    margin-left: 50px;
+}
+
+.sidebar h2 i {
+    color: #ff7a00;   /* Orange icon */
+    margin-right: 8px;
+    font-size: 20px;
+}
+
+/* Sidebar Links */
+.sidebar a {
+    text-decoration: none;
+    color: #555;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    transition: 0.3s ease;
+    font-weight: 500;
+}
+
+/* Icons spacing */
+.sidebar a i {
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+/* 🔥 HOVER EFFECT */
+.sidebar a:hover {
+    background: orange;
+    color: white;
+    transform: translateX(5px);
+}
+
+/* Optional: Active Link */
+.sidebar a.active {
+    background: orange;
+    color: white;
+}
+
+/* Main Content */
+.main-content {
+    margin-left: 240px;
+    padding: 30px;
+    width: 100%;
+}
+
+/* Dashboard Cards */
+.cards {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    flex: 1 1 250px;
+    min-width: 250px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #1f2937;
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px 0 0;
+    color: #111827;
+}
+
+.payroll-wrapper {
+    margin-top: 20px;
+}
+
+.payroll-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+
+.payroll-card h2 {
+    margin-bottom: 20px;
+    color: #1f2937;
+    text-align: center;
+}
+
+.payroll-card form input,
+.payroll-card form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #6d6fd570;
+}
+
+.payroll-card form button {
+    width: 100%;
+    padding: 10px;
+    background: #CF9FFF;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.payroll-card form button:hover {
+    background: #d79fff;
+}
+
+/* Payroll Table */
+.payroll-records table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.payroll-records th {
+    background: #444;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+.payroll-records td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.payroll-records tr:hover {
+    background-color: #f3f4f6;
+}
+
+/* Ranking Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #1f2937;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+tr:hover {
+    background-color: #e5e7eb;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .cards {
+        flex-direction: column;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        overflow-x: auto;
+    }
+
+    .sidebar a {
+        margin-right: 10px;
+    }
+}
+
+.employee-list-heading {
+    text-align: center;
+}
+
+/* ===== Payroll Layout Fix ===== */
+
+.payroll-wrapper {
+    max-width: 900px;        /* limit width */
+    margin: 0 auto;          /* center horizontally */
+}
+
+.payroll-card {
+    width: 100%;
+    max-width: 700px;        /* form smaller */
+    margin: 0 auto 30px auto;
+}
+
+.payroll-records table {
+    font-size: 14px;
+}
+
+/* ===== LOGIN PAGE STYLING ===== */
+
+/* ===== LOGIN PAGE CLEAN MODERN ===== */
+/* ===== LOGIN PAGE ISOLATED STYLE ===== */
+
+#login-page {
+    position: fixed;
+    inset: 0; /* top:0 right:0 bottom:0 left:0 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f6fb;
+    z-index: 999;
+}
+
+/* Card */
+#login-card {
+    width: 360px;
+    max-width: 90%;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+#login-card h2 {
+    margin: 0;
+    line-height: 1.2;
+}
+
+#login-card h5 {
+    margin: 4px 0 25px 0;  /* small gap from h2 + space before form */
+    font-weight: 400;
+    font-size: 14px;
+    color: #777;
+}
+
+/* Form Group */
+.form-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+/* Modern Rounded Input */
+.form-group input {
+    width: 100%;
+    padding: 14px 18px;
+    border-radius: 30px;
+    border: 2px solid #e0e0e0;
+    background: #fafafa;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+    box-sizing: border-box;   /* 👈 VERY IMPORTANT */
+}
+
+
+/* Hover Effect */
+.form-group input:hover {
+    border-color: #CF9FFF;
+}
+
+/* Focus Glow */
+.form-group input:focus {
+    border-color: #CF9FFF;
+    box-shadow: 0 0 10px rgba(102,126,234,0.25);
+    background: #fff;
+}
+
+/* Floating Label */
+.form-group label {
+    position: absolute;
+    left: 20px;
+    top: 14px;
+    font-size: 14px;
+    color: #999;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+
+.form-group input:focus + label,
+.form-group input:valid + label {
+    top: -8px;
+    left: 18px;
+    font-size: 12px;
+    background: #fff;
+    padding: 0 6px;
+    color: #667eea;
+}
+
+/* Button */
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 30px;
+    border: none;
+    background: #CF9FFF;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.login-btn:hover {
+    background: #5563d1;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102,126,234,0.3);
+}
+
+/* Error */
+.error-msg {
+    background: #ffe6e6;
+    color: #cc0000;
+    padding: 8px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+/* ===== ADD EMPLOYEE MODERN STYLE ===== */
+
+/* ===== ADD EMPLOYEE - LAVENDER THEME ===== */
+
+#add-employee-page {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+/* Card */
+#add-employee-card {
+    width: 500px;
+    max-width: 95%;
+    background: #ffffff;
+    padding: 45px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+}
+
+#add-employee-card h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #444;
+}
+
+/* Form Group */
+#add-employee-page .ae-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+/* Modern Rounded Input */
+#add-employee-page .ae-group input {
+    width: 100%;
+    padding: 15px 20px;
+    border-radius: 35px;
+    border: 2px solid #eee;
+    background: #fafafa;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+/* Hover Effect */
+#add-employee-page .ae-group input:hover {
+    border-color: #CF9FFF;
+}
+
+/* Focus Effect */
+#add-employee-page .ae-group input:focus {
+    border-color: #CF9FFF;
+    box-shadow: 0 0 12px rgba(207,159,255,0.35);
+    background: #fff;
+}
+
+/* Floating Label */
+#add-employee-page .ae-group label {
+    position: absolute;
+    left: 22px;
+    top: 15px;
+    font-size: 14px;
+    color: #999;
+    pointer-events: none;
+    transition: 0.3s ease;
+    background: transparent;
+}
+
+#add-employee-page .ae-group input:focus + label,
+#add-employee-page .ae-group input:valid + label {
+    top: -9px;
+    left: 20px;
+    font-size: 12px;
+    background: #fff;
+    padding: 0 6px;
+    color: #CF9FFF;
+}
+
+/* Button */
+#add-employee-page .ae-btn {
+    width: 100%;
+    padding: 15px;
+    border-radius: 35px;
+    border: none;
+    background: #CF9FFF;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Button Hover */
+#add-employee-page .ae-btn:hover {
+    background: #b87df5;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(207,159,255,0.4);
+}
+
+/* ===== VIEW EMPLOYEE - LAVENDER THEME ===== */
+
+#view-employee-page {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+/* Card */
+#employee-table-card {
+    width: 95%;
+    max-width: 1000px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+}
+
+/* Heading */
+#employee-table-card h2 {
+    margin-bottom: 25px;
+    color: #444;
+}
+
+/* Table */
+.employee-table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+/* Table Head */
+.employee-table th {
+    background: #25486a;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+}
+
+/* Table Rows */
+.employee-table td {
+    padding: 14px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* Row Hover */
+.employee-table tr:hover {
+    background: #f9f3ff;
+    transition: 0.2s ease;
+}
+
+/* Action Buttons Container */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+/* Edit Button */
+.edit-btn {
+    padding: 7px 15px;
+    border-radius: 20px;
+    background: #9fbbff;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+/* Edit Hover */
+.edit-btn:hover {
+    background: #b87df5;
+    box-shadow: 0 5px 15px rgba(207,159,255,0.4);
+    transform: translateY(-2px);
+}
+
+/* Delete Button */
+.delete-btn {
+    padding: 7px 15px;
+    border-radius: 20px;
+    background: #ff6b81;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+/* Delete Hover */
+.delete-btn:hover {
+    background: #e55065;
+    box-shadow: 0 5px 15px rgba(255,107,129,0.4);
+    transform: translateY(-2px);
+}
+
+/* Main Dashboard */
+#main-dashboard {
+    font-family: 'Arial', sans-serif;
+    background: #f4f7f8;
+    padding: 30px;
+}
+
+/* Title */
+#dashboard-title {
+    color: #2c3e50;
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-align: center;
+    text-shadow: 1px 1px 2px #bdc3c7;
+}
+
+/* Cards Container */
+#dashboard-cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+/* Individual Cards */
+#total-employees, #total-salary, #highest-paid {
+    background: linear-gradient(135deg, #9fc5ffb3, #ff9f9f9c);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 250px;
+    margin: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#total-employees:hover, 
+#total-salary:hover, 
+#highest-paid:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+#total-employees h3, 
+#total-salary h3, 
+#highest-paid h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* Ranking Table */
+#ranking-title {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+#ranking-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+#ranking-table th, #ranking-table td {
+    padding: 12px 15px;
+    text-align: center;
+}
+
+#ranking-table th {
+    background-color: #444; /* Solid modern blue */
+    color: white;
+    font-weight: bold;
+    padding: 12px 15px;
+    text-align: center;
+    box-shadow: inset 0 -2px 0 rgba(255,255,255,0.2); /* adds depth */
+}
+
+/* #ranking-table tr:nth-child(even) {
+    background-color: #f4f7f8;
+}
+
+#ranking-table tr:hover {
+    background-color: #dbe6fd;
+    transform: scale(1.02);
+    transition: 0.2s;
+} */
+
+/* ============================= */
+/* ✨ MODERN FOOTER DESIGN ✨ */
+/* ============================= */
+
+/* ============================= */
+/* ✨ EMS FOOTER (ID ISOLATED) ✨ */
+/* ============================= */
+
+#ems-footer {
+    width: 100%;
+    background: linear-gradient(135deg, #CF9FFF, #b87df5);
+    color: white;
+    padding: 40px 20px;
+    margin-top: 60px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    box-shadow: 0 -10px 30px rgba(207,159,255,0.3);
+}
+
+#ems-footer-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Left Section */
+#ems-footer-left h3 {
+    margin: 0 0 10px;
+    font-weight: 600;
+}
+
+#ems-footer-left p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* Center Section */
+#ems-footer-center {
+    font-size: 14px;
+    opacity: 0.95;
+}
+
+/* Right Links */
+#ems-footer-right a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 14px;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+/* Animated underline */
+#ems-footer-right a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background: white;
+    transition: 0.3s ease;
+}
+
+#ems-footer-right a:hover::after {
+    width: 100%;
+}
+
+#ems-footer-right a:hover {
+    opacity: 0.8;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    #ems-footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #ems-footer-right a {
+        margin: 0 8px;
+    }
+}
+
+/* Sidebar Icons */
+.sidebar a i {
+    margin-right: 10px;
+    width: 18px;
+    text-align: center;
+}
+
+.sidebar h2 i {
+    margin-right: 8px;
+}
+
+/* ===== EDIT EMPLOYEE PAGE ===== */
+
+/* Wrapper inside main-content, horizontally centered */
+#edit-employee-wrapper {
+    display: flex;
+    justify-content: center; /* center horizontally */
+    margin-top: 50px;        /* spacing from top */
+}
+
+/* Card styling */
+#edit-employee-card {
+    width: 500px;
+    max-width: 95%;
+    background: linear-gradient(135deg, #CF9FFF, #b87df5);
+    padding: 45px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    color: #fff;
+}
+
+/* Card Heading */
+#edit-employee-card h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+/* Form Groups */
+#edit-employee-card .ee-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+#edit-employee-card .ee-group input {
+    width: 100%;
+    padding: 15px 20px;
+    border-radius: 35px;
+    border: 2px solid #eee;
+    background: #fafafa;
+    color: #333;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Input focus */
+#edit-employee-card .ee-group input:focus{
+    border-color: #fff;
+    box-shadow: 0 0 12px rgba(255,255,255,0.5);
+    background: #fff;
+    color: #111;
+}
+
+/* Floating Labels */
+#edit-employee-card .ee-group label {
+    position: absolute;
+    left: 22px;
+    top: 15px;
+    font-size: 14px;
+    color: #666;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+
+#edit-employee-card .ee-group input:focus + label,
+#edit-employee-card .ee-group input:valid + label {
+    top: -9px;
+    left: 20px;
+    font-size: 12px;
+    background: #fff;
+    padding: 0 6px;
+    color: #CF9FFF;
+}
+
+/* Update Button */
+#edit-employee-card .ee-btn {
+    width: 100%;
+    padding: 15px;
+    border-radius: 35px;
+    border: none;
+    background: #fff;
+    color: #b87df5;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Button Hover */
+#edit-employee-card .ee-btn:hover {
+    background: #e0c0ff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Responsive */
+@media(max-width:768px){
+    #edit-employee-card{
+        width:100%;
+        padding:30px;
+    }
+}
+
+/* ===== EDIT EMPLOYEE PAGE ===== */
+
+/* Wrapper inside main-content, horizontally centered */
+#edit-employee-wrapper {
+    display: flex;
+    justify-content: center; /* center horizontally */
+    margin-top: 50px;        /* spacing from top */
+}
+
+/* Card styling */
+#edit-employee-card {
+    width: 500px;
+    max-width: 95%;
+    background: white;
+    padding: 45px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    color: black;
+}
+
+/* Card Heading */
+#edit-employee-card h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+/* Form Groups */
+#edit-employee-card .ee-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+#edit-employee-card .ee-group input {
+    width: 100%;
+    padding: 15px 20px;
+    border-radius: 35px;
+    border: 2px solid #eee;
+    background: #fafafa;
+    color: #333;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Input focus */
+#edit-employee-card .ee-group input:focus {
+    border-color: #B373fd;
+    box-shadow: 0 0 12px rgba(255,255,255,0.5);
+    background: #fff;
+    color: #111;
+}
+
+/* Floating Labels */
+#edit-employee-card .ee-group label {
+    position: absolute;
+    left: 22px;
+    top: 15px;
+    font-size: 14px;
+    color: #666;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+
+#edit-employee-card .ee-group input:focus + label,
+#edit-employee-card .ee-group input:valid + label {
+    top: -9px;
+    left: 20px;
+    font-size: 12px;
+    background: #CF9FFF;
+    padding: 0 6px;
+    color: #fff;
+}
+
+/* Update Button */
+#edit-employee-card .ee-btn {
+    width: 100%;
+    padding: 15px;
+    border-radius: 35px;
+    border: none;
+    background-color: #CF9FFF;
+    color: #fff;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Button Hover */
+#edit-employee-card .ee-btn:hover {
+    background: #b87df5;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(207,159,255,0.4);
+}
+
+/* Responsive */
+@media(max-width:768px){
+    #edit-employee-card{
+        width:100%;
+        padding:30px;
+    }
+}
+
+/* Make date input label stay on left, date text on right */
+.ae-group.date-row,
+.ee-group.date-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Label on left */
+.ae-group.date-row label,
+.ee-group.date-row label {
+    width: 120px;       /* fixed width for label */
+    margin: 0;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Input takes remaining space, text aligns right */
+.ae-group.date-row input[type="date"],
+.ee-group.date-row input[type="date"] {
+    flex: 1;
+    text-align: right;   /* date text on right */
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: #fafafa;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Float label for date inputs */
+.ae-group input[type="date"],
+.ee-group input[type="date"] {
+    text-align: left;           /* keep text left inside input */
+    padding-left: 15px;         /* space from left */
+}
+
+/* Float label when input has value or focus */
+.ae-group input[type="date"]:focus + label,
+.ae-group input[type="date"]:valid + label,
+.ee-group input[type="date"]:focus + label,
+.ee-group input[type="date"]:valid + label {
+    top: -9px;
+    left: 12px;
+    font-size: 12px;
+    background: #fff;
+    padding: 0 6px;
+    color: #CF9FFF; /* your theme color */
+}
